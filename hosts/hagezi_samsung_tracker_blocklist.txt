@@ -1,9 +1,8 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_61.txt
-! Version: 1.0.0.52
-! Last modified: 2026-10-11T06:33:01.231Z
+! Version: 1.0.0.58
+! Last modified: 2026-12-13T20:40:20.672Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 samsung-com.112.2o7.net
-0.0.0.0 metric.account-samsung.com
 0.0.0.0 samsungcard.data.adobedc.net
 0.0.0.0 samsungads.adsmeasurement.com
 0.0.0.0 samsung.appnext.com
@@ -76,6 +75,7 @@
 0.0.0.0 sia.internet.apps.samsung.com
 0.0.0.0 dc.di.atlas.samsung.com
 0.0.0.0 ddf.di.atlas.samsung.com
+0.0.0.0 dls.di.atlas.samsung.com
 0.0.0.0 dls-account.di.atlas.samsung.com
 0.0.0.0 dqa-auth.di.atlas.samsung.com
 0.0.0.0 regi.di.atlas.samsung.com
@@ -125,7 +125,6 @@
 0.0.0.0 prderrordumphsm.samsungcloudsolution.com
 0.0.0.0 prderrordumpssm.samsungcloudsolution.net
 0.0.0.0 report.gras.samsungdm.com
-0.0.0.0 us-report.gras.samsungdm.com
 0.0.0.0 diagmon-policy.samsungdm.com
 0.0.0.0 diagmon-serviceapi.samsungdm.com
 0.0.0.0 dev-apigw.samsungdmroute.com
@@ -147,10 +146,9 @@
 0.0.0.0 invitation.samsungiotcloud.com
 0.0.0.0 analytics.samsungknox.com
 0.0.0.0 analytics-stg.samsungknox.com
-0.0.0.0 api-analytics.samsungknox.com
-0.0.0.0 api-analytics-qa.samsungknox.com
 0.0.0.0 b2banalytics.samsungknox.com
 0.0.0.0 nmetrics.samsungmobile.com
+0.0.0.0 gld.samsungosp.com
 0.0.0.0 stats.samsungpass.com
 0.0.0.0 osb.samsungqbe.com
 0.0.0.0 osb-krsvc.samsungqbe.com
@@ -160,8 +158,6 @@
 0.0.0.0 lp.mkt-email.samsungsds.com
 0.0.0.0 tracking.mkt-email.samsungsds.com
 0.0.0.0 business.samsungusa.com
-0.0.0.0 api-samsung.swypeconnect.com
-0.0.0.0 lbs-samsung.swypeconnect.com
 0.0.0.0 samsungau.api.useinsider.com
 0.0.0.0 samsungca.api.useinsider.com
 0.0.0.0 samsunghk.api.useinsider.com
@@ -196,9 +192,7 @@
 0.0.0.0 moai-dev-samsung.com
 0.0.0.0 qmds-dev-samsung.com
 0.0.0.0 samsungacr.com
-0.0.0.0 samsungadhub.com
 0.0.0.0 samsungads.com
-0.0.0.0 samsungallstore.com
 0.0.0.0 samsungr.com
 0.0.0.0 samsungrm.com
 0.0.0.0 samsungtvads.com
